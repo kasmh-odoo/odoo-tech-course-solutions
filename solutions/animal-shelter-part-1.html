@@ -365,9 +365,21 @@ Copy
                     <h3> To Do's</h3>
 
                     <ul>
-                        <li> Create a module <b> animal_shelter</b></li>
-                        <li> Create the <b> __init__.py</b> and <b> __manifest__.py</b> files and a new folder models
-                            with another __init__.py inside it.</li>
+                        <li> Create a new module named <b> animal_shelter</b></li>
+                        <li> Inside the module, create three folders: models, views, and security.</li>
+                        <li> Create the __init__.py and __manifest__.py files at the root of the module.</li>
+                        <li> Inside the models folder, create an __init__.py file.</li>
+                        <li> Inside the security folder, create an ir.model.access.csv file, which will later contain
+                            the access rights for the models.</li>
+                        <li> Ensure that the root __init__.py imports the models folder so that Odoo can load the Python
+                            files defined within it.</li>
+                        <li> Configure the __manifest__.py file with the following:
+                            <ul>
+                                <li> The application name: <b> Animal Shelter.</b></li>
+                                <li> Its dependencies: <b> base</b>.</li>
+                                <li> Set <b> application to True</b> so that it is registered as a standalone application.</li>
+                            </ul>
+                        </li>
                     </ul>
 
                 </div>
@@ -375,16 +387,17 @@ Copy
                 <div>
                     <h3> Notes </h3>
                     <p>
-                        Please note the following when creating the new model:
+                        Please note the following when setting up the new module:
                     <ul>
-                        <li> The animals model should extend the models.Model base class, as it will allow for
-                        creation of persistent records.</li>
-                        <li> By convention, the naming of the Python files linked to a model should follow the snake case
-                        e.g. animals.py.</li>
-                        <li> Each model should be contained in its own separate file for maintainability and readability.
-                        Once done, the file structure of the module should look like this:</li>
+                        <li> The module should follow the standard Odoo module structure to ensure that future models, views, and security rules can be added easily.</li>
+                        <li> The models folder will contain the Python files defining the application's data models.</li>
+                        <li> The views folder will contain the XML files defining the application's user interface.</li>
+                        <li> The security folder will contain the access rights and security rules for the models.</li>
+                        <li> The __init__.py files are responsible for importing Python packages and ensuring that Odoo loads the module's code correctly.</li>
+                        <li> The __manifest__.py file defines the module's metadata, dependencies, and application settings.</li>
                     </ul>
-                    <img src = "../assets/img/module_structure.png" />
+                    <br />
+                    <img src="../assets/img/activity 1 module structure.png" />
                     </p>
                 </div>
 
